@@ -272,7 +272,7 @@ by chaining functions with <code>|&gt;</code>. So we also could have written it 
 <p>Here <code>me</code> is <em>piped-into</em> <code>addLike "Dark Chocolate"</code>. This will result in a new <code>Person</code> record
 that then is once again <em>piped-into</em> <code>addLike "Tea"</code>. In object-oriented programming we could
 achieve something similar if we have a <code>Person</code> class with a method <code>AddLike</code> that returns a
-new <code>Person</code> object, instead of modifying some <code>private</code> fields. in C# this would result into
+new <code>Person</code> object, instead of modifying some <code>private</code> fields. In C# this would result into
 something like this</p>
 <table class="pre"><tr><td class="lines"><pre class="fssnip"><span class="l">1: </span>
 <span class="l">2: </span>
