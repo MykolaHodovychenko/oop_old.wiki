@@ -412,7 +412,7 @@ know what <code>x</code> is, so we don't know what <code>y</code> is. But what d
 <p>Usually we are told that functions, or also classes, methods should be treated as <em>block-boxes</em>.
 So we should never have to look at how something is implemented. But the thing is, as long we
 have mutable data, that concept cannot work. Because as long we have mutable data it means that
-a function could do more as documented. We actually can never be sure that <code>x</code> don't get changed
+a function could do more as documented. We actually can never be sure that <code>x</code> doesn't get changed
 until we look at how <code>someFunction</code> is implemented. Lets look at another problem.</p>
 <table class="pre"><tr><td class="lines"><pre class="fssnip"><span class="l">1: </span>
 <span class="l">2: </span>
@@ -421,7 +421,7 @@ until we look at how <code>someFunction</code> is implemented. Lets look at anot
 <span class="l">5: </span>
 </pre></td>
 <td class="snippet"><pre class="fssnip highlighted"><code lang="fsharp"><span class="k">if</span> <span class="i">value</span><span class="o">.</span><span class="i">isValid</span> <span class="k">then</span>
-    <span class="i">someFunction</span> <span class="i">x</span>
+    <span class="i">someFunction</span> <span class="i">value</span>
     <span class="k">if</span> <span class="i">value</span><span class="o">.</span><span class="i">isValid</span> <span class="k">then</span>
         <span class="o">..</span><span class="o">.</span>
     <span class="o">..</span><span class="o">.</span>
