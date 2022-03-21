@@ -1,7 +1,7 @@
 <p>One important concept in functional programming is immutability. But also in
 object-oriented programming immutability and so called <em>immutable objects</em> getting
 more attention. The problem that I see especially from object-oriented programmers
-are really bad explanations. A lot of explanation I had see described it like this:
+are really bad explanations. A lot of explanation I had seen described it like this:
 <em>Just create a class and make all fields readonly (final or const) and
 you have an immutable object</em>.</p>
 <p>Explanations like these are <strong>horrible</strong>. Such explanations are so simplified that I
