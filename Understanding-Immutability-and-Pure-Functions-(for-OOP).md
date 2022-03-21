@@ -16,7 +16,7 @@ changing things. Immutability sounds not practical at all!</em></p>
 at all. Instead <em>immutability</em> is more on <strong>how</strong> to <em>handle change</em>. Immutability
 is not about forbidding some kind of operations. You still can add an element to
 an array, the difference is that you just do it differently.</p>
-<p>In an mutable world you would directly add your element to an array. In an immutable
+<p>In a mutable world you would directly add your element to an array. In an immutable
 world you create a new array with your added element instead. The key concept is to
 understand that instead of modifying something you create something <em>new</em> with your
 change applied.</p>
